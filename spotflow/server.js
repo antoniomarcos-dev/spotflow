@@ -5,7 +5,7 @@ import { randomBytes } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 
 const PORT = Number(process.env.PORT || 3000);
-const HOST = process.env.HOST || '127.0.0.1';
+const HOST = process.env.HOST || '0.0.0.0';
 const TOPIC = process.env.MQTT_TOPIC || 'spotflow/ceres/demo-iot/estacionamento';
 const DEMO = process.argv.includes('--demo');
 const BROKER = new URL(process.env.MQTT_URL || 'mqtt://broker.hivemq.com:1883');
